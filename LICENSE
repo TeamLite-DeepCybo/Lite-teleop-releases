@@ -1,0 +1,31 @@
+版权所有 © 2026 DeepCybo。保留所有权利。
+
+本仓库（Lite-teleop-releases）发布的全部安装包、文档等内容均为
+DeepCybo 私有闭源资产，仅授权 DeepCybo 客户按交付协议安装使用，
+**不授予任何公开使用许可**。
+
+未经版权所有者书面许可，任何人不得对发布内容进行再分发、反编译、
+修改、再许可、销售，或用于其他商业或非商业用途。
+
+如需获得授权，请联系版权所有者。
+
+---
+
+Copyright (c) 2026 DeepCybo. All rights reserved.
+
+All packages, documentation, and other materials published in this
+repository ("Lite-teleop-releases") are proprietary assets of DeepCybo,
+licensed to DeepCybo customers under their delivery agreement only.
+**No public license is granted.**
+
+No part of the published content may be redistributed, decompiled,
+modified, sublicensed, sold, or used for any other commercial or
+non-commercial purpose without prior written permission from the
+copyright holder.
+
+For licensing inquiries, please contact the copyright holder.
+
+---
+
+注：安装包内嵌的第三方开源组件遵循其各自附带的 LICENSE 文件，
+不受本声明约束（安装后见 /opt/prime-lite-vr/ 下的许可证目录）。
